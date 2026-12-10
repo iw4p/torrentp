@@ -10,6 +10,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/TorrentP.svg)](https://pypi.org/project/TorrentP)
 [![Supported Python versions](https://img.shields.io/pypi/pyversions/TorrentP.svg)](#Installation)
 [![Downloads](https://pepy.tech/badge/TorrentP)](https://pepy.tech/project/TorrentP)
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/nimaakbarzadeh)
 
 ### Installation
 
